@@ -1,8 +1,8 @@
 Package: ROBOSRMSMOTE
 Type: Package
 Title: Robust Oversampling with RM-SMOTE for Imbalanced Classification
-Version: 1.0.0
-Date: 2026-03-04
+Version: 1.0.1
+Date: 2026-12-05
 Authors@R: c(
     person("Emre", "Dunder", role = "aut"),
     person("Mehmet Ali", "Cengiz", role = "aut"),
@@ -15,6 +15,8 @@ Description: Provides the ROBOSRMSMOTE (Robust Oversampling with RM-SMOTE) frame
     better handle outliers and complex data distributions. The implemented 
     methodology builds upon and significantly expands the RM-SMOTE algorithm 
     originally proposed by Taban et al. (2025) <doi:10.1007/s10260-025-00819-8>.
+    The framework and its empirical evaluation are described in Dunder et al. 
+    (2026) <doi:10.1016/j.patcog.2026.115468>.
 License: GPL-3
 Encoding: UTF-8
 LazyData: true
@@ -23,11 +25,11 @@ Imports: rrcov (>= 1.7.0), meanShiftR (>= 0.56), stats
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2026-03-04 17:25:24 UTC; root
+Packaged: 2026-12-05 07:33:11 UTC; zainb
 Author: Emre Dunder [aut],
   Mehmet Ali Cengiz [aut],
   Zainab Subhi Mahmood Hawrami [aut, cre],
   Abdulmohsen Alharthi [aut]
 Maintainer: Zainab Subhi Mahmood Hawrami <zaianbsubhi@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-03-09 11:20:08 UTC
+Date/Publication: 2026-12-05 15:40:18 UTC

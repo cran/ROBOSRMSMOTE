@@ -1,0 +1,13 @@
+bibentry(
+  bibtype = "Article",
+  header  = "To cite ROBOSRMSMOTE in publications, please use:",
+  title   = "Robust covariance-based oversampling strategies for imbalanced classification",
+  author  = c(person("Emre", "D\u00fcnder"),
+              person("Mehmet Ali", "Cengiz"),
+              person("Zainab Subhi Mahmood", "Hawrami"),
+              person("Abdulmohsen", "Alharthi")),
+  journal = "Pattern Recognition",
+  year    = "2026",
+  pages   = "115468",
+  doi     = "10.1016/j.patcog.2026.115468"
+)
